@@ -8,6 +8,8 @@
 
 简体中文 | [English](README.md)
 
+本 fork 跟随上游 [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) 更新，仅在 [`feature/liquid-glass` 分支](https://github.com/NoctisWang528/DeskBox/tree/feature/liquid-glass) 为 Windows 11 的桌面格子新增了[**液态玻璃背景**](https://github.com/NoctisWang528/DeskBox/blob/feature/liquid-glass/docs/images/screenshots/liquid-glass-comparison.png)。
+
 [下载与安装](#下载与安装) · [核心功能](#核心功能) · [界面预览](#界面与视觉体验) · [技术概览](#技术概览) · [从源码构建](#从源码构建) · [授权协议](LICENSING.md)
 
 [![CI](https://github.com/Tianyu199509/DeskBox/actions/workflows/ci.yml/badge.svg)](https://github.com/Tianyu199509/DeskBox/actions/workflows/ci.yml)
@@ -30,6 +32,8 @@ DeskBox 基于 C#、WinUI 3、.NET 10 Native AOT 与 Rust 原生层构建，在�
 ---
 
 ## 下载与安装
+
+下方下载链接均指向上游官方版。要使用液态玻璃，请切换到 [`feature/liquid-glass` 分支](https://github.com/NoctisWang528/DeskBox/tree/feature/liquid-glass)，再[从源码构建](#从源码构建)。
 
 | 分发渠道 | 适用版本与特点 | 获取地址 |
 | --- | --- | --- |

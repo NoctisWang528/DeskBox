@@ -8,6 +8,8 @@
 
 English | [简体中文](README.zh-CN.md)
 
+This fork tracks [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox). Its only addition is a [**Liquid Glass** widget background](https://github.com/NoctisWang528/DeskBox/blob/feature/liquid-glass/docs/images/screenshots/liquid-glass-comparison.png) for Windows 11, available on the [`feature/liquid-glass` branch](https://github.com/NoctisWang528/DeskBox/tree/feature/liquid-glass).
+
 [Download](#download) · [Features](#features) · [Visual Experience](#visual-experience) · [Technical Overview](#technical-overview) · [Build from Source](#build-from-source) · [Licensing](LICENSING.md)
 
 [![CI](https://github.com/Tianyu199509/DeskBox/actions/workflows/ci.yml/badge.svg)](https://github.com/Tianyu199509/DeskBox/actions/workflows/ci.yml)
@@ -30,6 +32,8 @@ Built on C#, WinUI 3, .NET 10 Native AOT, and a Rust native Shell layer, DeskBox
 ---
 
 ## Download
+
+The links below point to official upstream builds. To use Liquid Glass, [build from source](#build-from-source) on the [`feature/liquid-glass` branch](https://github.com/NoctisWang528/DeskBox/tree/feature/liquid-glass).
 
 | Channel | Package & Highlights | Link |
 | --- | --- | --- |
