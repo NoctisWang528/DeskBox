@@ -1145,6 +1145,7 @@ public sealed partial class ContentWidgetWindow
     {
         InvalidateWindowInteractions();
         Visible = true;
+        _isSuspendedForMonitorOcclusion = false;
         SuppressAppWindowCompactVisibilityNotification = true;
         try
         {
@@ -1166,6 +1167,7 @@ public sealed partial class ContentWidgetWindow
     private bool _deferredTrayShowContentResume;
     private long _hiddenSinceTickMs = Environment.TickCount64;
     internal bool IsSuspendedForMonitorOcclusion => _isSuspendedForMonitorOcclusion;
+    protected override bool IsBackdropOccluded => _isSuspendedForMonitorOcclusion;
     internal long HiddenSinceTickMs => Visible ? 0 : _hiddenSinceTickMs;
 
     private void QueueVisibleContentResume()
@@ -1223,6 +1225,7 @@ public sealed partial class ContentWidgetWindow
 
         if (wasTrayShowInFlight)
         {
+            UpdateGlassPresentation();
             CompleteDeferredCompactHostShow();
             RecoverCustomBackgroundIfReleased();
             UpdateCustomPanoramaViewport();
@@ -1326,6 +1329,7 @@ public sealed partial class ContentWidgetWindow
         _isSuspendedForMonitorOcclusion = true;
         WidgetShellControl.SuspendVisualActivity();
         NotifyVisibleContentSuspended();
+        UpdateGlassPresentation();
     }
 
     internal void ResumeContentFromMonitorOcclusion()
@@ -1338,6 +1342,8 @@ public sealed partial class ContentWidgetWindow
 
         if (!IsHideAnimationRunning)
         {
+            if (SettingsService.Settings.WidgetShell.WidgetMaterialType == SettingsService.WidgetMaterialTypeLiquidGlass)
+                ApplyBackdropPreference();
             WidgetShellControl.ResumeVisualActivity();
         }
 

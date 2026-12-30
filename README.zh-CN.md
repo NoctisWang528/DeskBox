@@ -8,7 +8,7 @@
 
 简体中文 | [English](README.md)
 
-本 fork 跟随上游 [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) 更新，仅在 [`feature/liquid-glass` 分支](https://github.com/NoctisWang528/DeskBox/tree/feature/liquid-glass) 为 Windows 11 的桌面格子新增了[**液态玻璃背景**](https://github.com/NoctisWang528/DeskBox/blob/feature/liquid-glass/docs/images/screenshots/liquid-glass-comparison.png)。
+本 fork 的 `main` 分支跟随上游 [Tianyu199509/DeskBox](https://github.com/Tianyu199509/DeskBox) 更新，仅为 Windows 11 的桌面格子新增[**液态玻璃背景**](docs/images/screenshots/liquid-glass-comparison.png)。
 
 [下载与安装](#下载与安装) · [核心功能](#核心功能) · [界面预览](#界面与视觉体验) · [技术概览](#技术概览) · [从源码构建](#从源码构建) · [授权协议](LICENSING.md)
 
@@ -33,7 +33,7 @@ DeskBox 基于 C#、WinUI 3、.NET 10 Native AOT 与 Rust 原生层构建，在�
 
 ## 下载与安装
 
-下方下载链接均指向上游官方版。要使用液态玻璃，请切换到 [`feature/liquid-glass` 分支](https://github.com/NoctisWang528/DeskBox/tree/feature/liquid-glass)，再[从源码构建](#从源码构建)。
+下方下载链接均指向上游官方版。要使用液态玻璃，请在本 fork 的 `main` 分支上[从源码构建](#从源码构建)。
 
 | 分发渠道 | 适用版本与特点 | 获取地址 |
 | --- | --- | --- |
@@ -76,7 +76,7 @@ DeskBox 基于 C#、WinUI 3、.NET 10 Native AOT 与 Rust 原生层构建，在�
 ### 4. 胶囊模式、原生材质与多屏记忆
 
 - **智能胶囊与快速唤起**：任意格子可收起为桌面胶囊或组合成可拖拽胶囊栏，支持悬停展开、敏感内容隐私遮蔽；可通过托盘、`F7`、双击 `Ctrl`、`Alt+Space`、空白桌面双击或自定义全局快捷键唤起「快捷唤起层」。
-- **Windows 原生材质与个性定制**：支持云母（Mica）与亚克力（Acrylic）材质、DWM 圆角、单格子自定义图标/背景图，以及跟随材质、统一图片和按桌面前后位置取景的全景背景模式。
+- **格子背景与个性定制**支持云母、亚克力、纯色和自定义图片。在 Windows 11 上，打开「设置 → 个性化 → 格子背景」选择[液态玻璃](docs/articles/12-appearance-and-interaction.md#液态玻璃)，可以单独调节透明度、边缘折射和背景模糊度。统一图片、全景背景和单格子自定义图标仍可使用。
 - **按显示器拓扑的多屏记忆**：自动记忆每套外接显示器组合的布局并绑定显示器硬件身份，拔屏时自动收起或迁移、接回后逐格归位；DPI 缩放切换、睡眠唤醒与全屏游戏切分辨率均不破坏原有排版。
 
 ### 5. 轻量 Native AOT 运行时、备份与可靠性
